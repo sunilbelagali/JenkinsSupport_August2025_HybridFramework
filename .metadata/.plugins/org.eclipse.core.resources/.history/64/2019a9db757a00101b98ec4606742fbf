@@ -1,0 +1,17 @@
+package com.smartcare.pages;
+
+import com.smartcare.dataprovider.ConfigReader;
+import com.smartcare.factory.BrowserFactory;
+
+public class Sample {
+
+	public static void main (String[] args) {
+		
+	
+		System.out.println("I am launching the browser");
+		
+		 BrowserFactory.startBrowser("Chrome", "https://freelance-learn-automation.vercel.app/login");
+		 
+	}
+	
+}

@@ -1,0 +1,13 @@
+package com.smartcare.pages;
+
+import com.smartcare.dataprovider.ConfigReader;
+
+public class Sample {
+
+	public static void main (String[]args) {
+		
+		String username = ConfigReader.practiceConfigProperty("name");
+		System.out.println(username);
+	}
+	
+}

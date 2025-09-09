@@ -1,0 +1,4 @@
+name=money
+Browser = Edge
+appURL = https://freelance-learn-automation.vercel.app/login
+

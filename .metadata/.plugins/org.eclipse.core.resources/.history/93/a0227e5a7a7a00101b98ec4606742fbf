@@ -1,0 +1,4 @@
+name=money
+Browser = Chrome
+appURL = https://freelance-learn-automation.vercel.app/login
+

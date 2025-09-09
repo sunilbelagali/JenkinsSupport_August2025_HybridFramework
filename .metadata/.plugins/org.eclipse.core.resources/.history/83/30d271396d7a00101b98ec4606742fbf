@@ -1,0 +1,34 @@
+package com.smartcare.factory;
+
+public class BrowserFactory {
+
+	
+	public static void closeAllSession()
+	{
+		
+	}
+	
+	public static void closeurrentSession()
+	{
+		
+	}
+	
+	public static void getDriver()
+	{
+		
+	}
+	
+	public static WebDriver startBrowser(String Browser, String appURL)
+	{
+		if (Browser.equalsIgnoreCase("Chrome"))
+		{
+			driver = new ChromeDriver();
+		}
+		
+		else if (Browser.equalsIgnoreCase("Edge"))
+		{
+			driver = new EdgeDriver();
+		}
+	}
+	
+}

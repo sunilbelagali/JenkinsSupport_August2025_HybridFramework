@@ -1,0 +1,40 @@
+package com.smartcare.factory;
+
+public class BrowserFactory {
+
+	static WebDriver driver;
+	
+	public static void closeAllSession()
+	{
+		
+	}
+	
+	public static void closeurrentSession()
+	{
+		
+	}
+	
+	public static void getDriver()
+	{
+		
+	}
+	
+	public static void startBrowser(String Browser, String appURL)
+	{
+		if (Browser.equalsIgnoreCase("Chrome"))
+		{
+			driver = new ChromeDriver();
+		}
+		
+		else if (Browser.equalsIgnoreCase("Edge"))
+		{
+			driver = new EdgeDriver();
+		}
+		else
+		{
+			System.out.println("Currently we are not supported " +Browser+ "Browser");
+		}
+		
+	}
+	
+}
